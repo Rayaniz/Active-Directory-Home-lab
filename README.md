@@ -32,7 +32,7 @@ network troubleshooting.
 
 ### 1. Domain Controller Configuration
 
-screenshots/Screenshot 2026-12-02 085845.png
+![Domain Controller](screenshots/Screenshot 2026-12-02 085845.png)
 
 ### 2. Active Directory User Accounts
 
