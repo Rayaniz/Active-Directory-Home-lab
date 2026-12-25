@@ -32,11 +32,11 @@ network troubleshooting.
 
 ### 1. Domain Controller Configuration
 
-screenshots/
+screenshots/Screenshot 2026-12-02 085845.png
 
 ### 2. Active Directory User Accounts
 
-screenshots/02-domain-users.png
+screenshots/Screenshot 2026 
 
 ### 3. Domain-Joined Computers
 
