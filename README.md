@@ -36,15 +36,15 @@ network troubleshooting.
 
 ### 2. Active Directory User Accounts
 
-screenshots/Screenshot 2026 
+![Active Directory Users](screenshots/domain-users.png)
 
 ### 3. Domain-Joined Computers
 
-screenshots/03-domain-computers.png
+![Domain Computers](screenshots/domain-computers.png)
 
 ### 4. DNS Troubleshooting
 
-screenshots/04-dns-configuration.png
+![DNS Configuration](screenshots/dns-config.png)
 
 ## Troubleshooting Case Study: DNS Configuration
 
