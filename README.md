@@ -28,6 +28,24 @@ network troubleshooting.
 - Implemented a structured naming convention for
   users, computers and servers.
 
+## Project Screenshots
+
+### 1. Domain Controller Configuration
+
+screenshots/
+
+### 2. Active Directory User Accounts
+
+screenshots/02-domain-users.png
+
+### 3. Domain-Joined Computers
+
+screenshots/03-domain-computers.png
+
+### 4. DNS Troubleshooting
+
+screenshots/04-dns-configuration.png
+
 ## Troubleshooting Case Study: DNS Configuration
 
 ### Problem
